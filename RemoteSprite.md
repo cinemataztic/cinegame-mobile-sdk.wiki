@@ -1,0 +1,1 @@
+Listen for a property from a remote game host which provides an index into the specified array of Sprites. The OnReceive event is then invoked with the chosen Sprite.
