@@ -1,5 +1,7 @@
 # Runtime components
 
+Our list of runtime Components make it easy to create fun games without scripting. You can invoke events, count events, detect collisions, listen to user input and remote properties from a game host and send properties back to the game host.
+
 * [[AlignToAxes]]
 * [[AnchorPositionFrom3D]]
 * [[AnchorRotationFrom3D]]
