@@ -6,4 +6,4 @@ Properties which can be extracted are:
 * World position
 * World rotation
 * Linear world speed (world units per second)
-* Angular world speed (degrees per second)
+* Angular speed (degrees per second)
