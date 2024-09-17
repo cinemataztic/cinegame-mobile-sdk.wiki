@@ -1,0 +1,3 @@
+# AnimationEventListener
+
+With this component you can listen to [animation events](https://docs.unity3d.com/Manual/script-AnimationWindowEvent.html) and trigger [UnityEvents](https://docs.unity3d.com/Manual/UnityEvents.html) from them. Useful for timing events and spawning objects from animations. It can be used for eg throwing objects or shooting projectiles, adding a force to a Rigidbody, for sparking particle effects or triggering other animations.
