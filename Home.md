@@ -48,7 +48,6 @@ Our list of runtime Components make it easy to create fun games without scriptin
 * [[SetGraphicColor]]
 * [[SetParticlesColor]]
 * [[SetText]]
-* [[Slider]]
 * [[Spawn]]
 * [[Swipe]]
 * [[SwipeDirection]]
