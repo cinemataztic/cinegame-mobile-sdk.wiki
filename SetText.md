@@ -1,0 +1,1 @@
+You can define an array of strings to choose from by invoking method SetTextIndex with an index into the array
