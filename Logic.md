@@ -19,3 +19,5 @@ Functions:
 * **LineOfSight** - casts a ray from SourceObject to Other's Transform.position and sets Value to 0 if blocked or 1 if nothing was blocking
  
 _Pro tip: If you're using the Component as a counter, you can modulate ("loop") the value eg between 0 and 100 by setting a threshold event at 100 which invokes the SetValue() function with a parameter of 0_
+
+_Pro tip #2: A simple timer can be implemented by checking the Continuous property and setting an interval of eg 1 second and invoking the Add method from the OnBelow event with a parameter of 1. Then you can set a threshold of eg 10 to invoke some property or method after 10 seconds._
