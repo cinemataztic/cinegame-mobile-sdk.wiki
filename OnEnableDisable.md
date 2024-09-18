@@ -1,5 +1,3 @@
-# OnEnableDisable
-
 Invoke events when a GameObject becomes active or right before it is deactivated.
 
 You can optionally delay the OnEnable event by an arbitrary amount of seconds.
