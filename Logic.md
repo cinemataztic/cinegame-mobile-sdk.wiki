@@ -1,5 +1,3 @@
-# Logic
-
 Compare a dynamic value, distance, dot products, line-of-sight or angles against specific thresholds, and invoke events based on these.
 
 You can invoke simple arithmetic operations such as add, subtract, multiply and divide, boolean operations (and, or, xor), specify whether the threshold events should fire continuously each frame or only when passing one of the thresholds, and you can source the value from a field, a property or a method return value on an arbitrary component.  Example uses: 
@@ -10,3 +8,13 @@ You can invoke simple arithmetic operations such as add, subtract, multiply and 
 * You can monitor a property of a specific Component and invoke events when it changes
 
 You cannot directly compare complex types such as Vector3 or Quaternion, but you can compare the dot product or angles between objects. So instead of eg comparing the Y position of an object with a specific value, you can set a dummy object at the Y position you want as a threshold and then compare the dot product with it. The same with rotation angles.
+
+Functions:
+* **Value** - this can be a simple counter of events, it can be a boolean operation or some more advanced arithmetic logic (through invoking the Multiply or Divide methods). It can also be a readout of a property of the SourceObject-- for instance, the Transform.childCount property, or Transform.GetSiblingIndex, which can then invoke events based on the value of those.
+* **Distance** - the distance between the SourceObject and Other objects' transforms.
+* **Angle** - the angle between the SourceObject and Other objects' transforms.
+* **UpDown** - the dot product between SourceObject's up vector and the vector between SourceObject and Other's transforms.
+* **LeftRight** - same as UpDown but using SourceObject's right vector
+* **ForwardBack** - same as UpDown but using SourceObject's forward vector
+* **LineOfSight** - casts a ray from SourceObject to Other's Transform.position and sets Value to 0 if blocked or 1 if nothing was blocking
+ 
