@@ -1,4 +1,4 @@
-Compare a dynamic value, distance, dot products, line-of-sight or angles against specific thresholds, and invoke events based on these.
+Compare a dynamic value, distance, dot product, line-of-sight or angle against specific thresholds, and invoke events based on these.
 
 You can invoke simple arithmetic operations such as Add, Subtract, Multiply and Divide, boolean operations (And, Or, Xor), specify whether the threshold events should fire continuously each frame or only when Value passes one of the thresholds, and you can also source the value from a field, a property or a method return value on an arbitrary component.  Example uses: 
 * You can use it as a counter so that when a set amount of events have occurred (eg hits or deaths), you can invoke a method or set a property
