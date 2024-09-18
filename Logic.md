@@ -18,3 +18,4 @@ Functions:
 * **ForwardBack** - same as UpDown but using SourceObject's forward vector
 * **LineOfSight** - casts a ray from SourceObject to Other's Transform.position and sets Value to 0 if blocked or 1 if nothing was blocking
  
+_Pro tip: If you're using the Component as a counter, you can "loop" the value eg between 0 and 100 by setting a threshold event at 100 which invokes the SetValue() function with a parameter of 0_
