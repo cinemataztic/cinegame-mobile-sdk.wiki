@@ -22,7 +22,7 @@ You cannot directly compare complex types such as `Vector3` or `Quaternion`, but
 * **ForwardBack** - same as UpDown but using SourceObject's `Transform.forward`.
 * **LineOfSight** - casts a ray from SourceObject to Other's `Transform.position` and sets `Value` to 0 if blocked or 1 if nothing was blocking
  
-_Pro tip: Since v1.1.0, You can set the `Tolerance` property to a small amount to prevent "flickering" around a threshold-- for instance, if the distance between two objects is hovering around a threshold, you may get a lot of events below/above. If you set a small tolerance, you can dampen this behaviour._
+_Pro tip: Since v1.3.0, You can set the `Tolerance` property to a small amount to prevent "flickering" around a threshold-- for instance, if the distance between two objects is hovering around a threshold, you may get a lot of events below/above. If you set a small tolerance, you can dampen this behaviour._
 
 _Pro tip #2: If you're using this component as a counter, you can modulate (or "loop") the value eg between 0 and 100 by setting a threshold event at 100 which invokes the Subtract() function with a parameter of 100_
 
