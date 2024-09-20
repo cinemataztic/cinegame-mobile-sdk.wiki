@@ -22,6 +22,8 @@ You cannot directly compare complex types such as Vector3 or Quaternion, but you
 * **ForwardBack** - same as UpDown but using SourceObject's forward vector
 * **LineOfSight** - casts a ray from SourceObject to Other's Transform.position and sets Value to 0 if blocked or 1 if nothing was blocking
  
-_Pro tip: If you're using the Component as a counter, you can modulate ("loop") the value eg between 0 and 100 by setting a threshold event at 100 which invokes the SetValue() function with a parameter of 0_
+_Pro tip: Since v1.1.0, You can set the _Tolerance_ property to a small amount to prevent "flickering" around a threshold-- for instance, if the distance between two objects is hovering around a threshold, you may get a lot of events below/above. If you set a small tolerance, you can dampen this behaviour.
 
-_Pro tip #2: A simple timer can be implemented by checking the Continuous property and setting an interval of eg 1 second and invoking the Add method from the OnBelow event with a parameter of 1. Then you can set a threshold of eg 10 to invoke some property or method after 10 seconds._
+_Pro tip #2: If you're using the Component as a counter, you can modulate ("loop") the value eg between 0 and 100 by setting a threshold event at 100 which invokes the SetValue() function with a parameter of 0_
+
+_Pro tip #3: A simple timer can be implemented by checking the Continuous property and setting an interval of eg 1 second and invoking the Add method from the OnBelow event with a parameter of 1. Then you can set a threshold of eg 10 to invoke some property or method after 10 seconds._
