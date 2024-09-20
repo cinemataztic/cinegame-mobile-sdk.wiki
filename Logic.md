@@ -1,6 +1,9 @@
 Compare a dynamic value, distance, dot product, line-of-sight or angle against specific thresholds, and invoke events based on these.
 
-You can invoke simple arithmetic operations such as Add, Subtract, Multiply and Divide, boolean operations (And, Or, Xor), specify whether the threshold events should fire continuously each frame or only when Value passes one of the thresholds, and you can also source the value from a field, a property or a method return value on an arbitrary component.  Example uses: 
+You can invoke simple arithmetic operations such as Add, Subtract, Multiply and Divide, boolean operations (And, Or, Xor), specify whether the threshold events should fire continuously each frame or only when Value passes one of the thresholds, and you can also source the value from a field, a property or a method return value on an arbitrary component.  
+If you're sourcing a boolean value or using a boolean operation, _false_ is represented as 0 and _true_ is represented as 1.
+
+Example uses: 
 * You can use it as a counter so that when a set amount of events have occurred (eg hits or deaths), you can invoke a method or set a property
 * You can change color or enable GameObjects based on which side of a wall an object is located
 * You can enable a button or action based on the angle between two objects
