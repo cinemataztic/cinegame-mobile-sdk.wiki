@@ -4,13 +4,34 @@ Spawn a specific prefab via UnityEvents (can be remotely triggered with RemoteCo
 
 Instances with a Rigidbody can optionally be applied an initial velocity/impulse which can be slightly randomized to create rotational energy.
 
-If triggered remotely, the instance can be named and insert-sorted inside the parent container. Starting from Mobile SDK v1.4.0, the instance name can later be used to identify the instance and replicate properties into it. This enables the game host to eg create a sorted list on the client.
+If triggered remotely, the instance can be named and insert-sorted inside the parent container, like so:
+```
+{
+    "highscore": "Entry_1",
+}
+```
+Until Mobile SDK v1.4.0, you could only spawn one instance per message. Now you can spawn several instances in one go by sending a comma-separated list, like so:
+```
+{
+    "highscore": "Entry_1,Entry_2,Entry_3"
+}
+```
+If the instance name ends in a `_[integer]`, the instance is insert-sorted in the child list.
+
+If you don't care about naming instances, this will create three default named instances of the prefab referenced in a Spawn component with Key=`spawnInstances`:
+```
+{
+    "spawnInstances": ",,"
+}
+```
+
+Starting from Mobile SDK v1.4.0, the instance name can later be used to identify the instance and replicate properties into it. This enables the game host to eg create a sorted list on the client.
 
 The instance is initialized and updated remotely by sending an `_instance` object property to the mobile client like this:
 ```
 {
     "_instance": {
-        "_name": "SpawnedInstance_1",
+        "_name": "SpawnedInstance",
         "firstname": "Patrick"
     }
 }
@@ -23,7 +44,7 @@ If there are several Spawn components loaded at once, you can identify which one
 {
     "_spawn": "Highscore",
     "_instance": {
-        "_name": "HighscoreEntry_1",
+        "_name": "Entry_1",
         "firstname": "Patrick"
     }
 }
