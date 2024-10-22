@@ -36,6 +36,18 @@ The instance is initialized and updated remotely by sending an `_instance` objec
     }
 }
 ```
+- or multiple instances in an array like this:
+```
+{
+    "_instances": [{
+        "_name": "SpawnedInstance_1",
+        "firstname": "Patrick"
+    }, {
+        "_name": "SpawnedInstance_2",
+        "firstname": "Bo"
+    }]
+}
+```
 
 The `_name` property is reserved for identifying the instance by name. The rest of the properties are replicated within the instance just like normal properties are in a loaded scene.
 
