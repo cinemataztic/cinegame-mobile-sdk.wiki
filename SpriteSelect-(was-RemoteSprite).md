@@ -1,1 +1,1 @@
-Listen for a property from a remote game host which provides an index into the specified array of Sprites. The OnReceive event is then invoked with the chosen Sprite.
+Exchange Sprites on a UI Image, either through local events or remotely. Holds an array of Sprites which can be selected from based on sprite name or array index, or rotated by invoking Next and Previous methods. 
