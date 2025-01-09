@@ -1,1 +1,3 @@
 Exchange Sprites on a UI Image, either through local events or remotely. Holds an array of Sprites which can be selected from based on sprite name or array index, or rotated by invoking Next and Previous methods. 
+
+Starting from v1.6.2 you can set the component's Key property to a fully qualified URI instead of a built sprite's name, and the component will then attempt to download that URI as a texture, create a new Sprite and add it to the array, and then invoke the OnChange event with that new Sprite.
