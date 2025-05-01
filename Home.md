@@ -24,6 +24,7 @@ Our list of runtime Components make it easy to create fun games without scriptin
 * [[Gravity]]
 * [[Gyro]]
 * [[Joystick]]
+* [[LayoutAnimator]]
 * [[Logic]]
 * [[LookAt]]
 * [[MaterialProperty]]
