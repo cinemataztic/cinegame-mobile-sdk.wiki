@@ -27,3 +27,5 @@ _Pro tip: Since v1.3.0, You can set the `Tolerance` property to a small amount t
 _Pro tip #2: If you're using this component as a counter, you can modulate (or "loop") the value eg between 0 and 100 by setting a threshold event at 100 which invokes the Subtract() function with a parameter of 100_
 
 _Pro tip #3: A simple timer can be implemented by checking the Continuous property and setting an interval of eg 1 second and invoking the Add method from the OnBelow event with a parameter of 1. Then you can set a threshold of eg 10 to invoke some property or method after 10 seconds._
+
+_Pro tip #4: You can use the Logic component to format values to a string, eg for output in a Text component. Just invoke the SetValue () method and the OnUpdateString event will be invoked with the formatted string.
