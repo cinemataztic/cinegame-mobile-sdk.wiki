@@ -46,6 +46,7 @@ Our list of runtime Components make it easy to create fun games without scriptin
 * [[SendVariable]]
 * [[SetGraphicColor]]
 * [[SetParticlesColor]]
+* [[SetScriptProperty]]
 * [[SetText]]
 * [[Spawn]]
 * [[SpriteSelect (was RemoteSprite)]]
