@@ -16,6 +16,7 @@ Our list of runtime Components make it easy to create fun games without scriptin
 * [[Destroy]]
 * [[Dpad]]
 * [[DragDrop]]
+* [[DynamicInvoke]]
 * [[EffectController]]
 * [[Follow]]
 * [[Gesture]]
