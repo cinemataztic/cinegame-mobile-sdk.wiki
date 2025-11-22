@@ -1,4 +1,0 @@
-A powerful component which can route values into any pre-selected property, field or method of a Component. At runtime, you simply call the SetValue method with the appropriate parameter type.
-This component is highly flexible but a bit expensive, so this shouldn't been used too much each frame-- if possible, use other methods of changing properties runtime.
-
-_NB: The SetScriptProperty component will automatically convert a Transform parameter to a GameObject and vice versa, if needed. This means that for instance, you can route the Transform from GetTransformChild into the Prefab property of the SpawnComponent_

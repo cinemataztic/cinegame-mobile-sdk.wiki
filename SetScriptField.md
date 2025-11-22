@@ -1,0 +1,4 @@
+A powerful component which can route values into any pre-selected script field. At runtime, you simply call the SetValue method with the appropriate parameter type.
+This component lets you control hidden fields not accessible in normal UnityEvents. It is a bit expensive, so this shouldn't bee used too much each frame-- if possible, use other methods of achieving your goal.
+
+_NB: This component will automatically convert a Transform parameter to a GameObject and vice versa, if needed. This means that for instance, you can route the Transform from GetTransformChild into a GameObject field, and vice versa_
