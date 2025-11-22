@@ -1,4 +1,5 @@
 Spawn a specific prefab via UnityEvents (can be remotely triggered with RemoteControl). 
+_NOTE: In v2.1.0, you can now specify an array of prefabs to choose randomly from. You can also change the prefab at runtime_
 
 Instances with a Rigidbody can optionally be applied an initial velocity/impulse which can be slightly randomized to create rotational energy.
 
