@@ -8,5 +8,5 @@ When Crop method is invoked, it will invoke the OnCropUV event with the UV Rect 
 
 If the OnCropTexture event has any listeners, and the content is a UI Image or RawImage, a Texture2D cropped to the same area will be created and sent to these listeners.
 
-**UPDATE v2.2.0**: You can now rotate the child UI element as well, using multitouch-screen or -pad. The OnCupUV event will only trigger if the rotate feature is not enabled. The OnCropTexture will generate a correctly rotated, zoomed and panned, readable texture.
+**UPDATE v2.2.0**: You can now rotate the child UI element as well, using multitouch-screen or -pad. The OnCropUV event will only trigger if the rotate feature is not enabled. The OnCropTexture will generate a correctly rotated, zoomed and panned, readable texture.
 When the rotate feature is enabled, you can choose to use a circular boundary (eg for avatars). This will let the user go close to the borders of the child UI element while rotated.
